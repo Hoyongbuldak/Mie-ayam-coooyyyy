@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yie Amam Menu</title>
+  <link rel="stylesheet" href="source/style/style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <button class="menu-btn">☰</button>
+      <button href="login.html" class="login-btn">Login</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu-section">
+      <div class="side-products">
+        <div class="product">
+          <img src="./image/product/img2.png" alt="Es Teh Anget" />
+          <h3>Es Teh Anget</h3>
+          <p>Price: 5.000</p>
+          <button>Add to cart</button>
+        </div>
+
+        <div class="product">
+          <img src="./image/product/img3.png" alt="RRQ Lemon" />
+          <h3>RRQ Lemon</h3>
+          <p>Price: 7.000</p>
+          <button>Add to cart</button>
+        </div>
+      </div>
+
+      <!-- Main (slideshow) product -->
+      <div class="main-product">
+        <h2 class="section-title">TOP SELLER!</h2>
+        <div class="product-card">
+          <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+
+          <div class="product-content">
+            <img id="product-image" src="./image/product/img1.png" alt="Yie Amam Kimplot" />
+            <h3 id="product-name">Yie Amam Kimplot</h3>
+            <p id="product-price">Price: 15.000</p>
+            <p id="product-desc">Top Seller Food</p>
+            <button class="add-to-cart">Add to cart</button>
+          </div>
+
+          <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
